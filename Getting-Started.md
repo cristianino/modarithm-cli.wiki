@@ -239,3 +239,22 @@ chmod +x modarithm
 ## 🎉 Welcome to Modular Arithmetic!
 
 You're now ready to explore the fascinating world of modular arithmetic with Modarithm CLI. Happy calculating! 🧮✨
+
+---
+
+## 🔗 Navegación Rápida
+
+| Anterior | Inicio | Siguiente |
+|----------|--------|-----------|
+| - | [🏠 Home](Home) | [🍳 Cookbook](Cookbook) |
+
+---
+
+### 📱 ¿Te está siendo útil esta guía?
+
+- ⭐ [Dale una estrella al proyecto](https://github.com/cristianino/modarithm-cli)
+- 🐛 [Reporta un problema](https://github.com/cristianino/modarithm-cli/issues)
+- 💡 [Sugiere una mejora](https://github.com/cristianino/modarithm-cli/discussions)
+
+---
+
