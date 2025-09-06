@@ -101,3 +101,4 @@ This project is licensed under the MIT License. See the main repository for full
 *Happy exploring modular arithmetic!* 🚀
 
 </div>
+<- Resolves workflow deprecation Last updated: sáb 06 sep 2025 16:42:53 -05 -->
